@@ -1,0 +1,6 @@
+
+{
+  "name": "Graph Visualizer Pro",
+  "description": "A high-performance, dynamic visualizer for shortest path logistics. Experience Dijkstra, Bellman-Ford, A*, and BMSSP in a vibrant, prismatic neural dashboard.",
+  "requestFramePermissions": []
+}
